@@ -1,0 +1,1 @@
+faculty association, [[purdue]]. organises social events, several times a semester, to help faculty members socialise. —20261129

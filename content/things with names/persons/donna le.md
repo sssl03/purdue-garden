@@ -1,0 +1,1 @@
+student, in my [[ritual design (26.1SP)]] and [[exlab (26.3FA)]] courses. — 20261129

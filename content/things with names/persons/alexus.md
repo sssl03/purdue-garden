@@ -1,0 +1,1 @@
+alexus maschinot. works as an instructional designer at [[purdue]]. was one of my assigned mentors (with [[annette benson]]) on the [[impact course]]. she seems to _enjoy_ teaching in a way that i can relate with. —20261129

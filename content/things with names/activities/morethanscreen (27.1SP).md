@@ -1,0 +1,1 @@
+[[(course) data-driven design]] taught in spring 2027. course code `CGT 27208`.

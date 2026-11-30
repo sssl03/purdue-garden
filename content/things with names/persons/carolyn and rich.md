@@ -1,0 +1,1 @@
+carolyn jagacinski and her husband, richard. retired faculty members, [[purdue]]. we met at a [[purdue faculty association]] event when i'd just moved to purdue, and meet once a semester since. —20261129

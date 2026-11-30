@@ -1,0 +1,1 @@
+student, in my [[uxfun (26.3FA)]] course in fall 2026. — 20261129

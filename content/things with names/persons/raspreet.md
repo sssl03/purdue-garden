@@ -1,1 +1,1 @@
-former colleague from [[vunet]]. excellent badminton player. 
+former colleague from [[vunet]]. excellent badminton player. we ran together each week during my time with [[vunet]] in [[bangalore]].

@@ -1,0 +1,1 @@
+copenhagen institute of interaction design. formerly based in [[copenhagen]] (duh), but now located outside [[milan]]. —20261116

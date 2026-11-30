@@ -1,0 +1,1 @@
+retired faculty member, [[purdue]]. we met in [[the corec]] in my first year at purdue. —20261129
